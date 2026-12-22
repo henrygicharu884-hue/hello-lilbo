@@ -1,0 +1,5 @@
+print("LILBO MOBILE WORKSTATION")
+print("-----------------------")
+print("Python is working!")
+print("GitHub connection: READY")
+print("System status: ONLINE")
